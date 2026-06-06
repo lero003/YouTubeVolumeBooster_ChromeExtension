@@ -1,0 +1,49 @@
+/* UIコンテナのスタイリング */
+.yt-vb-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 12px 18px;
+  background-color: var(--yt-spec-badge-chip-background, #f2f2f2); /* YouTube公式色への適応 */
+  color: var(--yt-spec-text-primary, #0f0f0f);
+  border-radius: 12px;
+  font-size: 1.4rem;
+  font-family: "YouTube Noto", Roboto, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* ダークテーマへの対応 */
+[dark] .yt-vb-wrapper, 
+html[dark] .yt-vb-wrapper {
+  background-color: var(--yt-spec-badge-chip-background, #272727);
+  color: var(--yt-spec-text-primary, #f1f1f1);
+}
+
+/* ラベルテキスト */
+.yt-vb-label {
+  font-weight: 500;
+  margin-right: 15px;
+  white-space: nowrap;
+}
+
+/* 超ロングスライダー */
+#yt-volume-booster-slider {
+  flex-grow: 1; /* 横幅いっぱいに引き伸ばす */
+  min-width: 500px;
+  margin: 0 15px;
+  cursor: pointer;
+  accent-color: #ff0000; /* YouTube公式の赤色 */
+}
+
+#yt-volume-booster-slider:hover {
+  accent-color: #cc0000;
+}
+
+/* 数値表示部分 */
+#yt-volume-booster-value {
+  min-width: 55px;
+  text-align: right;
+  font-weight: 600;
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums; /* 数字の横揺れ防止（等幅フォント設定）*/
+}
